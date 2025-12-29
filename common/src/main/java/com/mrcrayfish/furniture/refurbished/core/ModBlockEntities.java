@@ -234,7 +234,7 @@ public class ModBlockEntities
             ModBlocks.LAMP_BLACK.get()
     });
 
-    public static final RegistryEntry<BlockEntityType<ElectricityGeneratorBlockEntity>> ELECTRICITY_GENERATOR = RegistryEntry.blockEntity(Utils.resource("electricity_generator"), ElectricityGeneratorBlockEntity::new, () -> new Block[]{
+    public static final RegistryEntry<BlockEntityType<ElectricityGeneratorBlockEntity>> ELECTRICITY_GENERATOR = RegistryEntry.blockEntity(Utils.resource("electricity_generator"), Services.BLOCK_ENTITY::createElectricityGeneratorBlockEntity, () -> new Block[]{
             ModBlocks.ELECTRICITY_GENERATOR_LIGHT.get(),
             ModBlocks.ELECTRICITY_GENERATOR_DARK.get()
     });

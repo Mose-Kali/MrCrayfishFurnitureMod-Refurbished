@@ -1,5 +1,6 @@
 package com.mrcrayfish.furniture.refurbished.platform.services;
 
+import com.mrcrayfish.furniture.refurbished.blockentity.ElectricityGeneratorBlockEntity;
 import com.mrcrayfish.furniture.refurbished.blockentity.FreezerBlockEntity;
 import com.mrcrayfish.furniture.refurbished.blockentity.RecycleBinBlockEntity;
 import com.mrcrayfish.furniture.refurbished.blockentity.StoveBlockEntity;
@@ -22,7 +23,11 @@ public interface IBlockEntityHelper
 
     StoveBlockEntity createStoveBlockEntity(BlockPos pos, BlockState state);
 
-    <T extends BaseContainerBlockEntity & WorldlyContainer> void createForgeSidedWrapper(T container, @Nullable Direction side);
+    ElectricityGeneratorBlockEntity createElectricityGeneratorBlockEntity(BlockPos pos, BlockState state);
+
+            <T extends BaseContainerBlockEntity & WorldlyContainer>
+
+    void createForgeSidedWrapper(T container, @Nullable Direction side);
 
     void reviveForgeCapabilities(BlockEntity blockEntity);
 }

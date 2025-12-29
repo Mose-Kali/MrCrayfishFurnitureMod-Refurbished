@@ -1,11 +1,6 @@
 package com.mrcrayfish.furniture.refurbished.platform;
 
-import com.mrcrayfish.furniture.refurbished.blockentity.ForgeFreezerBlockEntity;
-import com.mrcrayfish.furniture.refurbished.blockentity.ForgeRecycleBinBlockEntity;
-import com.mrcrayfish.furniture.refurbished.blockentity.ForgeStoveBlockEntity;
-import com.mrcrayfish.furniture.refurbished.blockentity.FreezerBlockEntity;
-import com.mrcrayfish.furniture.refurbished.blockentity.RecycleBinBlockEntity;
-import com.mrcrayfish.furniture.refurbished.blockentity.StoveBlockEntity;
+import com.mrcrayfish.furniture.refurbished.blockentity.*;
 import com.mrcrayfish.furniture.refurbished.platform.services.IBlockEntityHelper;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
@@ -41,6 +36,12 @@ public class ForgeBlockEntityHelper implements IBlockEntityHelper
     public StoveBlockEntity createStoveBlockEntity(BlockPos pos, BlockState state)
     {
         return new ForgeStoveBlockEntity(pos, state);
+    }
+
+    @Override
+    public ElectricityGeneratorBlockEntity createElectricityGeneratorBlockEntity(BlockPos pos, BlockState state)
+    {
+        return new ForgeElectricityGeneratorBlockEntity(pos, state);
     }
 
     @Override

@@ -1,5 +1,6 @@
 package com.mrcrayfish.furniture.refurbished.platform;
 
+import com.mrcrayfish.furniture.refurbished.blockentity.ElectricityGeneratorBlockEntity;
 import com.mrcrayfish.furniture.refurbished.blockentity.FreezerBlockEntity;
 import com.mrcrayfish.furniture.refurbished.blockentity.RecycleBinBlockEntity;
 import com.mrcrayfish.furniture.refurbished.blockentity.StoveBlockEntity;
@@ -32,6 +33,12 @@ public class FabricBlockEntityHelper implements IBlockEntityHelper
     public StoveBlockEntity createStoveBlockEntity(BlockPos pos, BlockState state)
     {
         return new StoveBlockEntity(pos, state);
+    }
+
+    @Override
+    public ElectricityGeneratorBlockEntity createElectricityGeneratorBlockEntity(BlockPos pos, BlockState state)
+    {
+        return new ElectricityGeneratorBlockEntity(pos, state);
     }
 
     @Override

@@ -5,6 +5,7 @@ import com.google.common.collect.ImmutableMap;
 import com.mrcrayfish.furniture.refurbished.blockentity.ElectricityGeneratorBlockEntity;
 import com.mrcrayfish.furniture.refurbished.core.ModBlockEntities;
 import com.mrcrayfish.furniture.refurbished.data.tag.BlockTagSupplier;
+import com.mrcrayfish.furniture.refurbished.platform.Services;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.particles.ParticleTypes;
@@ -79,7 +80,7 @@ public class ElectricityGeneratorBlock extends FurnitureHorizontalEntityBlock im
     @Override
     public BlockEntity newBlockEntity(BlockPos pos, BlockState state)
     {
-        return new ElectricityGeneratorBlockEntity(pos, state);
+        return Services.BLOCK_ENTITY.createElectricityGeneratorBlockEntity(pos, state);
     }
 
     @Nullable
